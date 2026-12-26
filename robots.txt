@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://zhilanpub.com/sitemap.xml
